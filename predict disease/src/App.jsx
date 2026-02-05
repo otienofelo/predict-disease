@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import AnimalSelector from "./components/AnimalSelector";
 import SymptomsChecker from "./components/SymptomsChecker";
 import ResultDisplay from'./components/ResultDispaly'
-import { animals, predictDisease } from "./data/DiseaseRules";
+import { animals, predictDisease } from "./data/PredictDisease";
 
 function App(){
 //state variable
